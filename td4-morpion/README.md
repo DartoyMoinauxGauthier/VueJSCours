@@ -1,7 +1,7 @@
 # TD4 - Morpion (VueJS 3 SPA / Router)
 
 Projet créé avec `npm create vue@latest` (vue-router + ESLint), axios installé, puis nettoyé (Ex. 2).
-API : https://morpion-api.edu.netlor.fr
+API : <https://morpion-api.edu.netlor.fr>
 
 ## Démarrer (PowerShell)
 

@@ -5,5 +5,5 @@ export default {
 </script>
 
 <template>
-  <main></main>
+  <RouterView />
 </template>
