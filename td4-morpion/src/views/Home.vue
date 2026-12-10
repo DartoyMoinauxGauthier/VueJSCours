@@ -1,5 +1,5 @@
 <script>
-// Ex. 4 : sommaire de l'application avec les trois accès principaux.
+// Menu principal
 export default {
   name: 'HomeView',
 }
@@ -9,7 +9,8 @@ export default {
   <main class="home">
     <h1>Morpion</h1>
     <nav class="menu">
-      <button type="button">Mon profil</button>
+      <!-- Vers profil -->
+      <button type="button" @click="$router.push({ name: 'profile' })">Mon profil</button>
       <button type="button">Nouvelle partie</button>
       <button type="button">Rejoindre une partie</button>
     </nav>
